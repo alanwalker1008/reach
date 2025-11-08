@@ -29,3 +29,4 @@ resultado = convolucionar(x1, x2)
 print(f"Señal x1: {x1}")
 print(f"Señal x2: {x2}")
 print(f"Resultado de la Convolución y: {resultado}")
+#mensaje ramdom
